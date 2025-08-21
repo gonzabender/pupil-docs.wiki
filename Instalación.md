@@ -11,7 +11,7 @@ En esta página encontrarás los pasos necesarios para instalar y probar la exte
 ## ⚙️ Pasos de instalación
 1. **Clonar el repositorio de código**  
    Ejecuta en una terminal:  
-   `git clone https://github.com/org/vscode-eyetracker-extension.git`  
+   `git clone https://github.com/matiasaduco/pupil`  
    `cd vscode-eyetracker-extension`
 
 2. **Instalar dependencias**  
