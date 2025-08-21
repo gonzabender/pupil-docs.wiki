@@ -12,5 +12,5 @@ Aquí encontrarás toda la información clave sobre el desarrollo de la extensi�
 - [Equipo](./Equipo)
 
 ## 📦 Repositorios
-- [Repositorio central de comunicación](https://github.com/org/vscode-eyetracker-extension-docs)
-- [Repositorio de código](https://github.com/org/vscode-eyetracker-extension)
+- [Repositorio central de comunicación](https://github.com/gonzabender/pupil-docs)
+- [Repositorio de código](https://github.com/matiasaduco/pupil)
