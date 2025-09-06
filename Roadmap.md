@@ -5,9 +5,7 @@
 - Configurar React + TS para la extensión.
 
 ## Entrega 2 – Integración Eyetracker
-- Detectar eventos de mirada.
-- Mover cursor según eyetracker.
+
 
 ## Entrega 3 – Usabilidad
-- Selección de texto por fijación visual.
-- Comandos de accesibilidad adicionales.
+
