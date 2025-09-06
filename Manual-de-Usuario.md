@@ -12,7 +12,7 @@ La extensión modificará el comportamiento del editor para que puedas **escribi
 
 ---
 
-## 👁️‍🗨️ Funcionalidades principales
+##  Funcionalidades principales
 
 ### 1. Navegación con la mirada
 - Apunta con la vista hacia una zona del editor.  
@@ -38,7 +38,7 @@ En **Ajustes de VSCode → Extensiones → Eyetracker Editor** puedes modificar:
 
 ---
 
-## 🛠️ Solución de problemas
+##  Solución de problemas
 
 - **El cursor no se mueve:**  
   Verifica que el eyetracker esté conectado y calibrado.  
@@ -49,7 +49,7 @@ En **Ajustes de VSCode → Extensiones → Eyetracker Editor** puedes modificar:
 
 ---
 
-## 📖 Consejos de uso
+##  Consejos de uso
 - Realiza la calibración del eyetracker antes de cada sesión para mayor precisión.  
 - Usa el modo **pantalla completa** en VSCode si quieres mejorar la detección.  
 - Descansa los ojos periódicamente para evitar fatiga visual.  
