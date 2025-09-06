@@ -11,7 +11,7 @@ En esta página encontrarás los pasos necesarios para instalar y probar la exte
 1. **Clonar el repositorio de código**  
    Ejecuta en una terminal:  
    `git clone https://github.com/matiasaduco/pupil`  
-   `cd vscode-eyetracker-extension`
+   `cd pupil`
 
 2. **Instalar dependencias**  
    En la misma carpeta del proyecto, correr:  
