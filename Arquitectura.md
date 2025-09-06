@@ -6,5 +6,4 @@ La extensión se compone de:
 - **Monaco Editor**: motor de edición de código.
 - **TypeScript**: lenguaje principal.
 - **VSCode API**: integración con el editor.
-- **Eyetracker API**: entrada de datos de seguimiento ocular.
 
