@@ -1,5 +1,6 @@
 # Casos de uso
 <img width="456" height="884" alt="image" src="https://github.com/user-attachments/assets/000c7a5c-2688-40c6-bca3-3c1f14a60540" />
+<img width="381" height="493" alt="image" src="https://github.com/user-attachments/assets/ecff7e48-5e7e-4145-ba78-e6980f1a63de" />
 
 ## Descripcion casos de uso
 | **Caso de Uso**                  | **Actores**     | **Descripción**                                                     | **Flujo Principal**                                                                                          |
