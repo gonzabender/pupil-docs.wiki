@@ -1,5 +1,5 @@
 # Casos de uso
-<img width="381" height="426" alt="image" src="https://github.com/user-attachments/assets/f139c6da-388f-4807-9e3f-0b263a02903c" />
+<img width="782" height="599" alt="image" src="https://github.com/user-attachments/assets/879787de-62fd-4959-998b-90e883ab058f" />
 
 
 ## Descripcion casos de uso
