@@ -1,5 +1,5 @@
 # Casos de uso
-<img width="1181" height="839" alt="image" src="https://github.com/user-attachments/assets/8756f986-5935-4f5a-8cac-272545501afd" />
+<img width="1181" height="839" alt="image" src="https://github.com/user-attachments/assets/16f03f6e-e349-4434-8bf6-abc936cb468d" />
 
 ## Descripción de casos de uso
 # Usar menu radial
