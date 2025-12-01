@@ -3,14 +3,11 @@
 Bienvenido a la wiki del proyecto.  
 Aquí encontrarás toda la información clave sobre el desarrollo de la extensión de VSCode controlada mediante un **eyetracker**.
 
-## 🔗 Secciones principales
+##  Secciones principales
 - [Arquitectura](./Arquitectura)
-- [Instalación](./Instalación)
-- [Manual de Usuario](./Manual-de-Usuario)
-- [Roadmap](./Roadmap)
 - [Decisiones Técnicas](./Decisiones-Técnicas)
 - [Equipo](./Equipo)
 
-## 📦 Repositorios
+##  Repositorios
 - [Repositorio central de comunicación](https://github.com/gonzabender/pupil-docs)
 - [Repositorio de código](https://github.com/matiasaduco/pupil)
